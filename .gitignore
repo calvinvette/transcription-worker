@@ -1,0 +1,1 @@
+/.venv/\n/__pycache__/\n/*.pyc\n/.pytest_cache/\n/.ruff_cache/\n/dist/\n/build/\n*.egg-info/
